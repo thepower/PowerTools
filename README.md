@@ -25,6 +25,6 @@ npm i @thepowereco/cli
 
 [About the Project](https://thepower.io/)
 
-[The Power API Reference](https://doc.thepower.io/docs/Build/api/api-reference)
+[The Power API Reference](https://doc.thepower.io/docs/api/api-reference)
 
 [Check out the docs](https://doc.thepower.io/docs/about)
